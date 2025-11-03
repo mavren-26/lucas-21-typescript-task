@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Tracker (TypeScript)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Task Tracker</h1>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <input id="title" name="title" placeholder="Task title" required />
+      <input id="description" name="description" placeholder="Short description (optional)" />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="controls">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Completed">Completed</button>
+        <button class="filter-btn" data-filter="Pending">Pending</button>
+      </div>
+      <div class="meta">
+        <span id="count-total">0</span> tasks
+      </div>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <!-- The compiled JS bundle should be referenced here -->
+  <script type="module" src="dist/app.js"></script>
+</body>
+</html>
